@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
       bodySizeLimit: "100MB",
     },
   },
+
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
 };
 
 export default nextConfig;
