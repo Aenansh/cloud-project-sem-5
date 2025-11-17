@@ -1,5 +1,4 @@
 import ActionDropdown from "@/components/ActionDropdown";
-import { Chart } from "@/components/Chart";
 import FormattedDateTime from "@/components/FormattedDateTime";
 import Thumbnail from "@/components/Thumbnail";
 import { Separator } from "@/components/ui/separator";
@@ -19,7 +18,6 @@ const Dashboard = async () => {
     <>
       <div className="dashboard-container">
         <section>
-          <Chart used={totalSpaceUsed.used} />
           <ul className="dashboard-summary-list">
             {usageSummary.map((summary) => (
               <Link
