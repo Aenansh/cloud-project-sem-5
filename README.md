@@ -1,36 +1,155 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StoreIt - Cloud Storage Application
 
-## Getting Started
+A modern cloud storage solution built for Semester 5 cloud computing project. StoreIt provides a secure, user-friendly platform for storing, managing, and sharing files in the cloud.
 
-First, run the development server:
+## 🚀 Features
 
+- **File Management**: Upload, download, and organize your files in the cloud
+- **Secure Authentication**: User authentication powered by Appwrite
+- **Real-time Updates**: Live synchronization of file changes
+- **Responsive Design**: Beautiful UI that works seamlessly on all devices
+- **File Sharing**: Share files with others securely
+- **Dark Mode Support**: Comfortable viewing experience with theme switching
+- **Analytics Dashboard**: Track your storage usage and file statistics
+
+## 🛠️ Tech Stack
+
+- **Frontend**: Next.js 15.3.4 with React 19
+- **Styling**: Tailwind CSS with custom animations
+- **Backend**: Appwrite (node-appwrite SDK)
+- **UI Components**: Radix UI for accessible component primitives
+- **Forms**: React Hook Form with Zod validation
+- **Charts**: Recharts for data visualization
+- **Type Safety**: TypeScript
+- **Dev Tools**: ESLint, Tailwind CSS Postcss
+
+## 📋 Language Composition
+
+- TypeScript: 82.3%
+- CSS: 17.3%
+- JavaScript: 0.4%
+
+## 📦 Installation
+
+### Prerequisites
+- Node.js 18.x or higher
+- npm or yarn
+
+### Setup
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Aenansh/cloud-project-sem-5.git
+cd cloud-project-sem-5
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Configure environment variables:
+Create a `.env.local` file with your Appwrite configuration:
+```env
+NEXT_PUBLIC_APPWRITE_ENDPOINT=your_appwrite_endpoint
+NEXT_PUBLIC_APPWRITE_PROJECT_ID=your_project_id
+APPWRITE_API_KEY=your_api_key
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Run the development server:
+```bash
+npm run dev
+```
 
-## Learn More
+5. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `npm run dev` - Start the development server with Turbopack
+- `npm run build` - Build the application for production
+- `npm start` - Start the production server
+- `npm run lint` - Run ESLint to check code quality
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Project Structure
 
-## Deploy on Vercel
+```
+cloud-project-sem-5/
+├── app/              # Next.js app directory
+├── components/       # Reusable React components
+├── lib/             # Utility functions and helpers
+├── public/          # Static assets
+├── styles/          # Global styles and Tailwind config
+└── package.json     # Project dependencies
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔐 Security Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Secure user authentication with Appwrite
+- Input validation using Zod schema validation
+- Protected routes and API endpoints
+- Secure file upload and download mechanisms
+
+## 🎨 UI/UX
+
+- **Modern Design**: Clean and intuitive interface
+- **Accessible Components**: Built with Radix UI for WCAG compliance
+- **Smooth Animations**: Tailwind CSS animations for delightful interactions
+- **Dark Mode**: Automatic theme detection with next-themes
+- **Responsive Layout**: Mobile-first design approach
+
+## 📊 Key Dependencies
+
+| Package | Purpose |
+|---------|---------|
+| next | React framework |
+| react-hook-form | Form state management |
+| zod | Schema validation |
+| @radix-ui/* | Accessible UI components |
+| appwrite | Backend services |
+| recharts | Data visualization |
+| tailwindcss | Utility-first CSS |
+
+## 🚀 Deployment
+
+The application is ready to be deployed on Vercel or any Node.js hosting platform.
+
+### Vercel Deployment
+
+1. Push your code to GitHub
+2. Connect the repository to Vercel
+3. Set environment variables in Vercel dashboard
+4. Deploy!
+
+## 📝 License
+
+This project is part of the Semester 5 cloud computing curriculum.
+
+## 👨‍💻 Author
+
+- **Aenansh** - [GitHub Profile](https://github.com/Aenansh)
+
+## 📅 Project Timeline
+
+- **Created**: November 13, 2025
+- **Last Updated**: January 2, 2026
+
+## 💡 Future Enhancements
+
+- [ ] Collaborative file editing
+- [ ] Advanced search and filtering
+- [ ] File versioning and recovery
+- [ ] Team collaboration features
+- [ ] API documentation
+- [ ] Mobile app
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📞 Support
+
+For issues and questions, please open an issue on the [GitHub repository](https://github.com/Aenansh/cloud-project-sem-5/issues).
+
+---
+
+**Happy storing! 📦**
